@@ -36,7 +36,7 @@
     "url": "https://github.com/auth0/node-jsonwebtoken/issues"
   },
   "dependencies": {
-    "jws": "^3.2.2",
+    "jws": "^3.2.3",
     "lodash.includes": "^4.3.0",
     "lodash.isboolean": "^3.0.3",
     "lodash.isinteger": "^4.0.4",
@@ -45,7 +45,7 @@
     "lodash.isstring": "^4.0.1",
     "lodash.once": "^4.0.0",
     "ms": "^2.1.1",
-    "semver": "^7.5.4"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "atob": "^2.1.2",
